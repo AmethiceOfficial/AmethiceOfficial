@@ -10,4 +10,6 @@ mlp
 ddlc
 vocaloid
 pjsk
+md
+tadc
 ders more but i always forgor

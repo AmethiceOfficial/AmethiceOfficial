@@ -27,3 +27,5 @@ My Socials:
 yt: https://www.youtube.com/@amethice_official
 
 tt: https://www.tiktok.com/@amethice_official
+
+dats it and have a wonderful day!

@@ -1,15 +1,29 @@
 ## Haiii
 
-Some of my nicknames are: Amethytic,Ame,Amei,Amethyst ect
+my name is amethice but yall can call me Amethytic,Ame,Amei,Amethyst etc 
 
-my fandoms:
+Fandoms im in:
 
 dw
+
 crk
+
 mlp
+
 ddlc
+
 vocaloid
+
 pjsk
+
 md
+
 tadc
-ders more but i always forgor
+
+ders more but i forgor as usual
+
+My Socials:
+
+yt: https://www.youtube.com/@amethice_official
+
+tt: https://www.tiktok.com/@amethice_official
